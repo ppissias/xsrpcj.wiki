@@ -9,10 +9,14 @@ each instance of a service implementation, for example:
 
 will use 1 TCP connection with the server. On each interaction (on each method call) it will check if it has a valid connection and it not it will try to create one, throwing a `RemoteCommunicationsException `if it cannot. 
 
-Each instance will also use one thread that is reading data out of the TCP connection. The thread that is making a call, for example :
+Each instance will also use one thread that is reading data out of the TCP connection. 
+
+The thread that is making a call, for example :
 `SearchPersonResponse resp = serverRef.search( ... ) ; `
 
-will be used to push the data through the TCP connection and then wait (if the method call has a reply) until the reply has arrived and has been processed by the reader thread. There is a default timeout of 60 seconds that deals with error cases, for example if a server crashes before it sends back a reply or if a server misbehaves and does not send back a reply at all. In these rare cases the client will throw a `RemoteCommunicationsException `after 60 seconds. 
+will be used to push the data through the TCP connection and then wait (if the method call has a reply) until the reply has arrived and has been processed by the reader thread. 
+
+There is a default timeout of 60 seconds that deals with error cases, for example if a server crashes before it sends back a reply or if a server misbehaves and does not send back a reply at all. In these rare cases the client will throw a `RemoteCommunicationsException `after 60 seconds. 
 
 ### On the server side
 when we start the server, for example:
