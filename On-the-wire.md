@@ -15,3 +15,7 @@ So in summary each "rpc packet" going back and forth between the server and its 
 **extending the protocol**
 
 Having the message container containing a generic array of bytes as the message, allows easy extensions such as message compression and custom message encryption to be added if needed. We would just need to extend the message container to include this information (if the message is encrypted or compressed). 
+
+**extending for supporting other languages**
+
+It should be straightforward generating similar code for any programming language since the packet encoding is based on protocol buffers ( [ message container [message] ] ). The 32-bit header indicating the size of the rest of the packet is a big endian 32-bit signed two's complement integer (Java's default int encoding). 
