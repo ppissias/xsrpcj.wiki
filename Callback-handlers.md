@@ -1,6 +1,6 @@
 For each service that defines a callback data type, we define a single callback handler per service instance. 
 
-When we create the client side instance that can communicate with the server, for example ([full JSON service description](https://github.com/ppissias/xsrpcj-examples/blob/master/xsrpcj-simple/src/main/proto/service-desc.json)):
+When we create the client side instance that can communicate with the server, for example ([example JSON service description](https://github.com/ppissias/xsrpcj-examples/blob/master/xsrpcj-simple/src/main/proto/service-desc.json)):
 
 `PersonsClientService serverRef = new PersonsClientServiceImpl(serverHost, cbHandler);`
 
