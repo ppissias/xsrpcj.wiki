@@ -1,6 +1,6 @@
 ### This section explains a bit better the internal encoding of the messages going back and forth in xsrpcj
 
-On our [service description](https://github.com/ppissias/xsrpcj-examples/blob/master/xsrpcj-simple/src/main/proto/service-desc.json) file, we define the messages (requests, replies and callback messages).
+In our [service description](https://github.com/ppissias/xsrpcj-examples/blob/master/xsrpcj-simple/src/main/proto/service-desc.json) file, we define the messages (requests, replies and callback messages).
 
 The on-the-wire encoding of these messages is defined by protocol buffers, as this is by default what we use to generate these data types.
 
