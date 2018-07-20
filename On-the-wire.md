@@ -4,7 +4,7 @@ In our [service description](https://github.com/ppissias/xsrpcj-examples/blob/ma
 
 The on-the-wire encoding of these messages is defined by protocol buffers, as this is by default what we use to generate these data types.
 
-For each server, xsrpcj generates a message container (such as the one here: [generated message container](https://github.com/ppissias/xsrpcj-examples/blob/master/xsrpcj-simple/src/main/proto/PersonsMessageContainer.proto) ) that can describes what message it contains. 
+For each server, xsrpcj generates a message container (such as the one here: [generated message container](https://github.com/ppissias/xsrpcj-examples/blob/master/xsrpcj-simple/src/main/proto/PersonsMessageContainer.proto) ) that describes what message it contains. 
 
 On top of this, a 32-bit packet length is added. 
 
