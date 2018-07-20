@@ -6,13 +6,13 @@ When we create the client side service implementation object, for example ( see 
 
 we pass a callback handler `cbHandler`. 
 
-When we invoke the service that defines the callback:
+When we later invoke the service (that has also a callback data type):
 
 `PersonNotificationRequest notificationRequest = ... ;`
 
 `serverRef.notify(notificationRequest);`
 
-any asynchronous replies sent by the server, will be handled by the callback handler we passed to the service implementation constructor. 
+any asynchronous replies sent by the server, as a result of the service invocation, will be handled by the callback handler we passed to the service implementation constructor. 
 
 ### Using multiple callback handlers
 
